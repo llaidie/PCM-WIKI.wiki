@@ -1,1 +1,1 @@
-Welcome to the PCM-WIKI wiki!![](https://user-images.githubusercontent.com/10921496/114902624-48a25780-9e16-11eb-9681-4c51fd7a9f56.png)
+Welcome to the PCM-WIKI wiki!!
